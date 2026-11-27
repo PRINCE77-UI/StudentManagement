@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Management</title>
+  <link rel="stylesheet" href="/css/portal.css">
+</head>
+<body>
+  <header class="app-bar">
+    <div class="shell app-bar__inner">
+      <div>
+        <h1>Student Management</h1>
+        <p>ASP.NET Core Web API with custom middleware</p>
+      </div>
+      <a class="btn btn--light" href="/swagger" target="_blank" rel="noopener">API documentation</a>
+    </div>
+  </header>
+
+  <main class="shell layout">
+    <section class="panel form-panel" aria-labelledby="form-title">
+      <div class="panel__head">
+        <h2 id="form-title">Add student</h2>
+      </div>
+
+      <form id="student-form" class="form" novalidate>
+        <div id="form-errors" class="form-errors" role="alert" hidden></div>
+
+        <label for="name">Full name</label>
+        <input id="name" name="name" type="text" maxlength="100" autocomplete="off" placeholder="Enter full name" required>
+
+        <label for="email">Email address</label>
+        <input id="email" name="email" type="email" maxlength="150" autocomplete="off" placeholder="student@example.com" required>
+
+        <label for="course">Course</label>
+        <select id="course" name="course" required>
+          <option value="">Select a course</option>
+          <option>Computer Engineering</option>
+          <option>Information Technology</option>
+          <option>Electronics and Communication</option>
+          <option>Electrical Engineering</option>
+          <option>Mechanical Engineering</option>
+          <option>Civil Engineering</option>
+        </select>
+
+        <label for="age">Age</label>
+        <input id="age" name="age" type="number" min="16" max="60" placeholder="16 to 60" required>
+
+        <div class="form__actions">
+          <button id="submit-btn" class="btn btn--primary" type="submit">Add student</button>
+          <button id="reset-btn" class="btn btn--ghost" type="button">Clear form</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="panel" aria-labelledby="list-title">
+      <div class="panel__head panel__head--split">
+        <h2 id="list-title">Student records</h2>
+        <input id="search" class="search" type="search" placeholder="Search by name, email or course" aria-label="Search students">
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">ID</th>
+              <th scope="col">Name</th>
+              <th scope="col">Email</th>
+              <th scope="col">Course</th>
+              <th scope="col" class="num">Age</th>
+              <th scope="col"><span class="sr-only">Actions</span></th>
+            </tr>
+          </thead>
+          <tbody id="student-rows"></tbody>
+        </table>
+        <p id="empty-state" class="empty" hidden></p>
+      </div>
+
+      <div class="panel__foot">
+        <span id="count-label">Loading students...</span>
+        <span>REST API &middot; /api/students</span>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="/js/portal.js"></script>
+</body>
+</html>

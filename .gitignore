@@ -1,0 +1,15 @@
+## .NET build output
+bin/
+obj/
+publish/
+
+## Visual Studio / Rider / VS Code
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+## OS files
+.DS_Store
+Thumbs.db

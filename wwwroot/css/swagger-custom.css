@@ -1,0 +1,7 @@
+.swagger-ui .topbar { background: #14233a; padding: 10px 0; }
+.swagger-ui .info .title { color: #14233a; }
+.swagger-ui .btn.execute { background: #1d5d8f; border-color: #1d5d8f; }
+.swagger-ui .opblock.opblock-get    { border-color: #1d5d8f; background: rgba(29, 93, 143, .05); }
+.swagger-ui .opblock.opblock-post   { border-color: #216b3a; background: rgba(33, 107, 58, .05); }
+.swagger-ui .opblock.opblock-put    { border-color: #b7791f; background: rgba(183, 121, 31, .05); }
+.swagger-ui .opblock.opblock-delete { border-color: #a8271f; background: rgba(168, 39, 31, .05); }
