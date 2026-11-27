@@ -7,8 +7,6 @@
 
 A RESTful **Student Management API** built with **ASP.NET Core (.NET 8)**. It supports full CRUD operations on student records, follows a clean layered structure (Controller → Service → Model), and uses **custom middleware** for request logging and global error handling. A lightweight web portal and Swagger documentation are included, so the API can be tried out as soon as it starts.
 
-> Developed as **Experiment 10** of *01CE1523 – .NET Technologies*, Department of Computer Engineering, Marwadi University.
-
 ---
 
 ## Features
@@ -66,7 +64,7 @@ StudentManagement/
 ### Run the project
 
 ```bash
-git clone https://github.com/AvinashRaj1703/StudentManagement.git
+git clone https://github.com/PRINCE77-UI/StudentManagement.git
 cd StudentManagement
 dotnet restore
 dotnet run
@@ -96,10 +94,10 @@ Base URL: `http://localhost:5100/api/students`
 
 ```json
 {
-  "name": "Avinash Raj",
-  "email": "avinash@gmail.com",
+  "name": "Prince Kumar",
+  "email": "Prince@gmail.com",
   "course": "Computer Engineering",
-  "age": 19
+  "age": 21
 }
 ```
 
@@ -187,15 +185,6 @@ warn: StudentManagement.Middleware.RequestLoggingMiddleware[0]
       HTTP GET /api/students/99 returned 404 in 2 ms
 ```
 
-## Screenshots
-
-| Student portal | Swagger UI |
-|---|---|
-| ![Student portal](docs/screenshots/portal.png) | ![Swagger UI](docs/screenshots/swagger.png) |
-
-| Request logging middleware |
-|---|
-| ![Console logs](docs/screenshots/logs.png) |
 
 ## Design notes
 
@@ -210,8 +199,3 @@ warn: StudentManagement.Middleware.RequestLoggingMiddleware[0]
 - Data is stored in memory and resets when the application restarts.
 - Possible next steps: Entity Framework Core with SQL Server or SQLite, pagination, authentication with JWT, unit tests with xUnit, and Docker support.
 
-## Author
-
-**Avinash Raj**
-B.Tech Computer Engineering, Marwadi University
-GitHub: [@AvinashRaj1703](https://github.com/AvinashRaj1703)
